@@ -7,7 +7,7 @@ The UI adheres to best practices and utilizes tools to achieve optimized, perfor
 The rendering of the tables takes advantage of React's new [Transition API](https://react.dev/reference/react/useTransition) and [Virtualization](https://virtuoso.dev/). Transition sets the table rendering to low priority, allowing more important tasks like user input to be prioritized. React can efficiently render the rows while still being responsive to search bar input. Virtualization is used to render only the UI that is visible within a viewport or a scrollable container. This is an excellent solution for rendering large datasets. Instead of forcing the main thread to create all the data, it creates only a viewable subset, then efficiently updates the container as the user scrolls.
 
 ### Performance
-React itself is an efficient library for creating UIs. Combined with the Transition API, which uses concurrency behind the scenes, and Virtualization, this approach results in performant, ready-to-production UIs.
+[React](https://react.dev/) itself is an efficient library for creating UIs. Combined with the Transition API, which uses concurrency behind the scenes, and Virtualization, this approach results in performant, ready-to-production UIs.
 
 ### Accessibility
 [Material UI](https://mui.com/) Components adhere to [WAI-ARIA specifications](https://www.w3.org/TR/wai-aria-1.2/). By utilizing components like Dialogs and forms, the app becomes more accessible and keyboard-user-friendly. This enhances the User Experience, especially for those who rely on screen reader tools.
